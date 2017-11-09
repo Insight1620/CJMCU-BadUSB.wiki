@@ -5,8 +5,8 @@
 It creates pause in script execution (value is in milliseconds).
 Example:
 
-DELAY 200
-STRING
+    DELAY 200
+## STRING
 
 Prints alphanumeric and special characters.
 Example:
