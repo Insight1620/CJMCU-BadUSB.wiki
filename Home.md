@@ -108,4 +108,4 @@ They work just like a normal keystrokes.
 * SCROLLLOCK
 * SPACE
 * TAB
-* F1, F2, F3...F12
+* All fucntion keys (F1, F2, F3....Etc)
